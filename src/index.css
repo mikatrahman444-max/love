@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background-color: #07030a;
+    color: #fce7f3;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Pink gradient typography utility */
+.text-pink-grade {
+  background: linear-gradient(135deg, #fff0f7 0%, #f9a8d4 35%, #f472b6 68%, #db2777 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-pink-grade-soft {
+  background: linear-gradient(90deg, #fce7f3 0%, #f472b6 55%, #ec4899 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom sleek dark-rose scrollbar for the 120-country drawer */
+.rose-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.rose-scroll::-webkit-scrollbar-track {
+  background: rgba(24, 9, 31, 0.5);
+}
+
+.rose-scroll::-webkit-scrollbar-thumb {
+  background: rgba(244, 114, 182, 0.35);
+  border-radius: 3px;
+}
+
+.rose-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 114, 182, 0.6);
+}

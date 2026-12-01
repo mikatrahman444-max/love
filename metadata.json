@@ -1,0 +1,6 @@
+{
+  "name": "3D Eternal Love Sphere",
+  "description": "An interactive 3D rotating heart and spherical galaxy displaying I Love You in 120 languages across the world with pink color grading in dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
